@@ -4,7 +4,7 @@ STAEM is a full stack project clone of the gaming platform Steam. The goal is to
 <details>
   <summary>Table of Contents</summary>
 
-  1. [Hosting](#Hosting)
+  1. [Hosting]
   2. [User Auth](#User-Auth)
   3. [Home Page](#Home-Page)
   4. [Game Preview](#Game-Preview)
