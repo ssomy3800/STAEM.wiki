@@ -6,18 +6,18 @@ STAEM is a full stack project clone of the gaming platform Steam. The goal is to
 
   1. [Hosting](#Hosting)
   2. [User Auth](#User-Auth)
-  3. [Home Page](#Home Page)
-  4. [Game Preview](#Game Preview)
+  3. [Home Page](#Home-Page)
+  4. [Game Preview](#Game-Preview)
   5. [Searching](#Searching)
   6. [Cart](#Cart)
-  7. [Production Readme](#Production Readme)
+  7. [Production Readme](#Production-Readme)
   
 </details>
 
 ## Hosting(1 day)
 
 
-## User Auth {User-Auth} (2 days)
+## User Auth (2 days)
 
 - new users are able to create accounts.
 - constraints for valid password/account.
