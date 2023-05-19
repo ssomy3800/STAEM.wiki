@@ -7,12 +7,12 @@ Hosting
 <details>
   <summary>Table of Contents</summary>
 
-  - [Section 1](#section-1)
-  - [Section 2](#section-2)
-  - [Section 3](#section-3)
+  1. [Hosting](#Hosting)
+  2. [Section 2](#section-2)
+  3. [Section 3](#section-3)
 </details>
 
-## Section 1 {#section-1}
+## Hosting {#Hosting}
 
 This is the content of section 1.
 
