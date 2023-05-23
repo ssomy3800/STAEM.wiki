@@ -1,0 +1,10 @@
+- `/`
+  - `Splash`
+- `/login`
+  - `SessionForm`
+- `signUp`
+  - `SessionForm`
+- `users/:userId`
+  - `profileComponent`
+- `/`
+  - `Splash`
