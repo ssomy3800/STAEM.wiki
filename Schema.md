@@ -34,6 +34,7 @@
 |`name`|string|not null, indexed, unique|
 |`price`|double|indexed,not null|
 |`rating`|double|indexed,not null|
+|`description`|string|not null|
 
 
 - Indexed on name, unique:true
