@@ -33,6 +33,7 @@
 |`id`|integer|not null, primary key|
 |`name`|string|not null, indexed, unique|
 |`price`|double|indexed,not null|
+|`rate`|double|indexed,not null|
 
 
 - Indexed on name, unique:true
