@@ -1,10 +1,27 @@
 - `/`
-  - `Splash`
+  - `Head`
+  - `Game Recommendations`
+  - `Game List`
+  - `Footer`
+
 - `/login`
   - `SessionForm`
-- `signUp`
+
+- `/signUp`
   - `SessionForm`
-- `users/:userId`
+
+- `/users/:userId`
   - `profileComponent`
-- `/`
-  - `Splash`
+  - `gamePurchased`
+
+- `/game`
+  - `GameList`
+
+- `/game/:gameId`
+  - `gameTrail`
+  - `reviews`
+  - `gameInfo`
+
+- `/users/:userId/cart`
+  - `addedGames`
+  - `totalPrice`
