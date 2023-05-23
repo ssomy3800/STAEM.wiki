@@ -6,8 +6,10 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`username`|string|not null, indexed, unique|
-|`password digest`|string|not null|
-|`session token`|string|not null, indexed, unique|
+|`password_digest`|string|not null|
+|`session_token`|string|not null, indexed, unique|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 - Indexed on username, unique:true
 - Indexed on session token, unique:true
@@ -22,6 +24,8 @@
 |name|data type|detail|
 |---|---|---|
 |`id`|integer|not null, primary key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 - belongs to a user
 - has many games
@@ -35,6 +39,8 @@
 |`price`|double|indexed,not null|
 |`rating`|double|indexed,not null|
 |`description`|string|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 
 - Indexed on name, unique:true
@@ -50,6 +56,8 @@
 |name|data type|detail|
 |---|---|---|
 |`id`|integer|not null, primary key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 - belongs to user
 
@@ -59,5 +67,7 @@
 |name|data type|detail|
 |---|---|---|
 |`id`|integer|not null, primary key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 - belongs to user
