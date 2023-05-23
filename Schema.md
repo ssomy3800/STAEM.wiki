@@ -33,11 +33,12 @@
 |`id`|integer|not null, primary key|
 |`name`|string|not null, indexed, unique|
 |`price`|double|indexed,not null|
-|`rate`|double|indexed,not null|
+|`rating`|double|indexed,not null|
 
 
 - Indexed on name, unique:true
 - Indexed on price, 
+- Indexed on rating,
 - belongs to user
 - belongs to cart
 - has many likes
