@@ -1,0 +1,14 @@
+# Backend Routes
+# HTML
+- `GET /` - `StaticPagesController#FrontEndIndex`
+#API Endpoint
+### `users`
+- `POST /api/users` - sign up
+### `session`
+- `GET /api/session` - rerender session
+- `POST /api/session` - login session
+- `DELETE /api/session` - logout session
+### `carted_game`
+- `GET /api/carted_game` - return games in user's cart(require login)
+- `EDIT /api/carted_game` - edit game in user's cart(require login)
+- `DELETE /api/carted_game` - remove game in user's cart(require login)
