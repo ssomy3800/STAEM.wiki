@@ -1,7 +1,6 @@
-# Backend Routes
 # HTML
 - `GET /` - `StaticPagesController#FrontEndIndex`
-#API Endpoint
+# API Endpoint
 ### `users`
 - `POST /api/users` - sign up
 ### `session`
@@ -16,3 +15,10 @@
 ### `games`
 - `GET /api/games` - return all games name
 - `GET /api/games/:game_id` - return specific game infos
+
+### `reviews`
+- `POST /api/reviews` - return games in user's cart(require login)
+- `EDIT /api/reviews/:id` - edit a review for a game(require login)
+- `DELETE /api/reviews/:id` - remove a review for a game(require login)
+
+
