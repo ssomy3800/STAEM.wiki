@@ -12,3 +12,7 @@
 - `GET /api/carted_game` - return games in user's cart(require login)
 - `EDIT /api/carted_game` - edit game in user's cart(require login)
 - `DELETE /api/carted_game` - remove game in user's cart(require login)
+
+### `games`
+- `GET /api/games` - return all games name
+- `GET /api/games/:game_id` - return specific game infos
