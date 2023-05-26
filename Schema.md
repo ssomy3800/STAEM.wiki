@@ -24,11 +24,14 @@
 |name|data type|detail|
 |---|---|---|
 |`id`|integer|not null, primary key|
+
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 - belongs to a user
+- 
 - has many games
+
 
 ### `Game`
 
