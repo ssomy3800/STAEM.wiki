@@ -8,9 +8,9 @@
 - `POST /api/session` - login session
 - `DELETE /api/session` - logout session
 ### `carted_game`
-- `GET /api/carted_game` - return games in user's cart(require login)
-- `EDIT /api/carted_game` - edit game in user's cart(require login)
-- `DELETE /api/carted_game` - remove game in user's cart(require login)
+- `GET /api/users/#id/carted_game` - return games in user's cart(require login)
+- `EDIT /api/users/#id/carted_game` - edit game in user's cart(require login)
+- `DELETE /api/users/#id/carted_game` - remove game in user's cart(require login)
 
 ### `games`
 - `GET /api/games` - return all games name
