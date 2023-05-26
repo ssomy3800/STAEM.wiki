@@ -16,21 +16,20 @@
 - has one cart
 - has many likes
 - has many comments
--has many games
+- has many carted_games
 
 
-### `Cart`
+### `Carted_Game`
 
 |name|data type|detail|
 |---|---|---|
 |`id`|integer|not null, primary key|
-
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-- belongs to a user
-- 
-- has many games
+
 
 
 ### `Game`
