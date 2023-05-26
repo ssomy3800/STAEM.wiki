@@ -5,7 +5,7 @@
       1:{
         id: 1,
         username: "abc",
-        img_url: url,
+        imgUrl: url,
         cartId: 1,
         gameId: [2,4],
         
@@ -13,7 +13,7 @@
       2:{
         id: 2,
         username: "aca",
-        img_url: url,
+        imgUrl: url,
         cartId: 2,
         gameId: [1],
         
@@ -21,7 +21,7 @@
       3:{
         id: 3,
         username: "aaa",
-        img_url: url,
+        imgUrl: url,
         cartId: 3,
         gameId: [1,3],
         
